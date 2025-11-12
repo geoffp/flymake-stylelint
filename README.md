@@ -13,10 +13,18 @@ Make sure `stylelint` is installed, either:
 
 ### Automatic install with straight, use-package, etc.
 
+#### Using straight
 the git recipe is:
 
 ```lisp
 '(flymake-stylelint :type git :host github :repo "orzechowskid/flymake-stylelint" :branch "master")
+```
+
+#### Using vanilla `use-package`
+```lisp
+(use-package flymake-stylelint
+  :vc (:url "https://github.com/orzechowskid/flymake-stylelint.git"
+        :rev :newest))
 ```
 
 ### Manual install
