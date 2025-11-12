@@ -123,9 +123,9 @@ Create Flymake diag messages from contents of STYLELINT-STDOUT-BUFFER, to be rep
 (defun flymake-stylelint--executable-args ()
 	"Internal function.  Get a list of additional arguments to pass to the
 stylelint process."
-	(if (listp flymake-eslint-executable-args)
-			flymake-eslint-executable-args
-		(list flymake-eslint-executable-args)))
+	(if (listp flymake-stylelint-executable-args)
+			flymake-stylelint-executable-args
+		(list flymake-stylelint-executable-args)))
 
 ;; heavily based on the example found at
 ;; https://www.gnu.org/software/emacs/manual/html_node/flymake/An-annotated-example-backend.html
